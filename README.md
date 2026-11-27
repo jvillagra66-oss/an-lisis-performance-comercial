@@ -181,9 +181,7 @@ jupyter notebook Entrega_final_Villagra_Jorge_Matias.ipynb
 ## 👤 Autor
 
 **Matías Villagra**
-- 📊 Analista de Datos en formación
-- 🔗 Experiencia en logística y supply chain
-- 🐙 GitHub: [TU_USUARIO]
+- 🔗 Experiencia en logística
 - 📍 Argentina
 
 ---
